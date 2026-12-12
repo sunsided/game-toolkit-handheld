@@ -236,22 +236,22 @@ dependencies = [
 
 [[package]]
 name = "co5300"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5a1710a2e1a49904aa2a56c6e849296de0734bd32040db34c533b9c3b7eda08a"
+checksum = "387c3d7e7adf4730bba89c7db7e63613f4cae4fd0c67ae606766ac2f60879020"
 dependencies = [
- "co5300-registers",
+ "co5300-commands",
  "embedded-hal 1.0.0",
 ]
 
 [[package]]
-name = "co5300-registers"
-version = "0.1.0"
+name = "co5300-commands"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "78861df6ea0999691b9d763b734b095b8172d13fa681f254ac75afcd410033c7"
+checksum = "d748441d859dec60b1f50d32e3bdccc08b1ad2ceb757e10dbf7e788a06a02213"
 dependencies = [
  "bitfield-struct",
- "hardware-registers",
+ "hardware-commands",
 ]
 
 [[package]]
@@ -320,9 +320,9 @@ checksum = "a31eee39dddec8330830986fcd7625edb5a24ec90ea038215273bbc3adb08ac6"
 
 [[package]]
 name = "cst820"
-version = "0.2.2"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab9a892538ae07b863fbdec844ff286141be5be34bb272563c8344821b5020c5"
+checksum = "18b7cef31bf8f271e836e86c8913a76df3a7ae1888c5cb9e2f5fdfa28ccd88d6"
 dependencies = [
  "cst820-registers",
  "embedded-hal 1.0.0",
@@ -330,9 +330,9 @@ dependencies = [
 
 [[package]]
 name = "cst820-registers"
-version = "0.2.2"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "181322dfc8a5ae7dfcad513fe7b6c9c0fc7c1177b399031b183fdb237dd8ce8d"
+checksum = "775fb9636a41725c22208dd9158967efd68e45a10a2ad0fdc498f1b8f2037b75"
 dependencies = [
  "bitfield-struct",
  "hardware-registers",
@@ -830,10 +830,19 @@ dependencies = [
 ]
 
 [[package]]
-name = "hardware-registers"
-version = "0.4.1"
+name = "hardware-commands"
+version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f976dc13fb88f8e7b1dc5dd324debd2eefd7d6e9627ffe7801080f388163aa4d"
+checksum = "2dc68ed8976f1d2126cce56b54f2ce99f6ece441ee4ea31ff1801e5c331112f3"
+dependencies = [
+ "hardware-registers",
+]
+
+[[package]]
+name = "hardware-registers"
+version = "0.5.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f6b7a0672de33183ac8ab7ba2c3be881a8e35cada29636a08f3bc76680085188"
 
 [[package]]
 name = "hash32"
@@ -1416,9 +1425,9 @@ dependencies = [
 
 [[package]]
 name = "tca6408a"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3cc768d8e8b773011d840afc66fb66c07934b0d208412d5e49db7a4623979a30"
+checksum = "5a0f0a50d21b6d0b66b795f9ae1e1a2a2cec1d78edbb575646906a9643b2edec"
 dependencies = [
  "embedded-hal 1.0.0",
  "tca6408a-registers",
@@ -1426,9 +1435,9 @@ dependencies = [
 
 [[package]]
 name = "tca6408a-registers"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2196d960077e7d1fd380ecd2727b3fc1eea7fac324abae5b9d85aad4334af33f"
+checksum = "e563b5473a2c4922ef015fc8750b029ae9b5c13c99e0a6b7141b6b78a2d9b080"
 dependencies = [
  "bitfield-struct",
  "hardware-registers",

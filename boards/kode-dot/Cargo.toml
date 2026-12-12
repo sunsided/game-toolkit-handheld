@@ -26,12 +26,12 @@ wokwi = ["dep:co5300"]
 
 [dependencies]
 game-toolkit-handheld = { path = "../../crates/handheld", version = "0.1" }
-co5300 = { version = "0.1", optional = true }
-cst820 = "0.2"
+co5300 = { version = "0.2", optional = true }
+cst820 = "0.3"
 embedded-hal = "1.0"
 esp-idf-svc = "0.53"
 log = "0.4"
-tca6408a = "0.1"
+tca6408a = "0.2"
 
 [dev-dependencies]
 game-toolkit-handheld-demos = { path = "../../crates/demos" }
