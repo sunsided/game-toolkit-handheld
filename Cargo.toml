@@ -28,7 +28,7 @@ uninlined_format_args = "warn"
 
 [workspace.dependencies]
 embedded-graphics = "0.8"
-game-toolkit = "0.11"
+game-toolkit = "0.14"
 env_logger = "0.11"
 log = "0.4"
 
